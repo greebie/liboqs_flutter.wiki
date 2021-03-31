@@ -1,12 +1,12 @@
 Welcome to the liboqs_flutter wiki!
 
-Brief Architecture Description of LiboqsFlutter Dart Library
+# Brief Architecture Description of LiboqsFlutter Dart Library
 
-Background
+## # Background
 
 Support to include liboqs post-quantum library for key encapsulation and signatures in mobile smart phones involves can be accomplished using existing Java and C++ libraries. These languages tend to be low-level and difficult to learn compared to more popular languages like Python. It is possible to build liboqs libraries for higher level languages such as Swift and Kotlin, but these are platform specific – either iOS or Android, but not both.
 
-To experiment and test post-quantum cryptography in a mobile environment, the liboqs flutter package provides a Dart library and Flutter implementation of the main liboqs functions in a prototype stored on Github at https://github.com/greebie/liboqs_flutter.
+To experiment and test post-quantum cryptography in a mobile environment, the liboqs flutter package provides a Dart library and Flutter implementation of the main liboqs functions in a prototype.
 
 This document provides an overview of the repository with a brief description of the prototype architecture for testing post-quantum cryptography in a mobile app environment.
 Definitions
@@ -15,17 +15,18 @@ Dart is a C-style programming language, built by Google, that is type safe, obje
 
 Flutter is a framework, developed by Google, which compiles Dart code into Android and IOS native code at the same time. Similar to other web frameworks like Angular, Bootstrap and React, it has a widget-based architecture for consistent user interface design across devices and browsers. Its major competitors are REACT Native (Facebook) and Ionic (Open Source).
 
-Advantages
+## Advantages
 
 Flutter is currently a very popular method of building mobile applications in both Android and iOS. Google claims that there are over 500,000 developers using Flutter on a monthly basis and 2 million total developers since its 1.0 release. Recent articles comparing the major cross-platform mobile development Frameworks have Flutter at the top in terms of popularity and community. 
 
 Updates to Flutter occur quite rapidly with new releases approximately every month. It has over 117 thousand stars on Github.com. Updates to Dart occur even more frequently with new developments happening almost daily.
 
-License
+## License
 
-Both Dart and Flutter are released under the BSD license.
+Both Dart and Flutter are released under the BSD license. Refer to [the liboqs library for details on the specific algorithms.](https://github.com/open-quantum-safe/liboqs#license).
 
  
+
 Figure 1: Current architecture for FlutterLiboqs. (Dotted lines mean items that are not currently implemented.)
 Current Design
 
