@@ -2,7 +2,7 @@ Welcome to the liboqs_flutter wiki!
 
 # Brief Architecture Description of LiboqsFlutter Dart Library
 
-## # Background
+## Background
 
 Support to include liboqs post-quantum library for key encapsulation and signatures in mobile smart phones involves can be accomplished using existing Java and C++ libraries. These languages tend to be low-level and difficult to learn compared to more popular languages like Python. It is possible to build liboqs libraries for higher level languages such as Swift and Kotlin, but these are platform specific – either iOS or Android, but not both.
 
@@ -25,7 +25,7 @@ Updates to Flutter occur quite rapidly with new releases approximately every mon
 
 Both Dart and Flutter are released under the BSD license. Refer to [the liboqs library for details on the specific algorithms.](https://github.com/open-quantum-safe/liboqs#license).
 
- 
+ ![Infographic on architecture.](misc/liboqs_mobile.png)
 
 Figure 1: Current architecture for FlutterLiboqs. (Dotted lines mean items that are not currently implemented.)
 Current Design
